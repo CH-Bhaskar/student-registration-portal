@@ -1,0 +1,31 @@
+/* Online Student Registration - Bhaskar C H (4GH24CS021) */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:#eef3fa;color:#14213d;line-height:1.6}
+header{background:linear-gradient(90deg,#0b5fa5,#0aa6a6);color:#fff;text-align:center;padding:28px 16px}
+header h1{font-size:1.8rem}
+header p{opacity:.92}
+.card{max-width:760px;margin:28px auto;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(20,33,61,.12);padding:28px}
+fieldset{border:1px solid #dbe4ef;border-radius:10px;padding:18px;margin-bottom:20px}
+legend{font-weight:700;color:#0b5fa5;padding:0 8px}
+label{display:block;font-weight:600;margin:12px 0 5px}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{
+  width:100%;padding:10px 12px;border:1px solid #c4d2e4;border-radius:8px;font:inherit;background:#fbfdff}
+input:focus,select:focus,textarea:focus{outline:2px solid #0aa6a6;border-color:#0aa6a6}
+.inline{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:4px}
+.check{display:inline-flex;align-items:center;gap:6px;font-weight:500;margin:4px 0}
+.terms{margin-top:16px}
+.alert{border-radius:10px;padding:14px 16px;margin-bottom:18px}
+.alert.success{background:#e6f7ee;border:1px solid #34c759;color:#0c5a2a}
+.alert.error{background:#fdecec;border:1px solid #e5484d;color:#8a1f24}
+.alert ul{margin-left:20px}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;border:1px solid #0b5fa5;
+  background:#fff;color:#0b5fa5;font-weight:700;cursor:pointer;text-decoration:none;font:inherit}
+.btn.primary{background:linear-gradient(90deg,#0b5fa5,#0aa6a6);color:#fff;border:none}
+h2{color:#0b5fa5;margin-bottom:12px}
+table.summary{width:100%;border-collapse:collapse;margin-bottom:20px}
+table.summary th,table.summary td{border:1px solid #dbe4ef;padding:10px 14px;text-align:left;vertical-align:top}
+table.summary th{background:#eef3fa;width:34%;color:#0b5fa5}
+footer{text-align:center;color:#5b6b82;padding:18px}
+@media(max-width:640px){.card{margin:16px;padding:20px}header h1{font-size:1.4rem}}
+@media print{.noprint,footer{display:none}body{background:#fff}.card{box-shadow:none;margin:0}}
